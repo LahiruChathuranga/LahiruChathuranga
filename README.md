@@ -7,6 +7,9 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/developer/lahiru-chathuranga/id1830723819">
+    <img src="https://img.shields.io/badge/App%20Store-7%20Published%20Apps-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store — 7 Published Apps" />
+  </a>
   <a href="https://www.linkedin.com/in/hiru93">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -42,13 +45,126 @@ Senior iOS Engineer with **8+ years** of experience (including **3+ years of tec
 
 ---
 
-### Shipped on the App Store
+### Published on the App Store
 
-| App | Description | Link |
-| :--- | :--- | :--- |
-| **Ember Fox: Focus & App Blocker** | Mascot-led SwiftUI productivity app with one-tap focus mode and scheduled app blocking to cut screen time | [App Store](https://apps.apple.com/sg/app/ember-fox-focus-app-blocker/id6757117435) |
-| **Snap.AI – AI Image Generator** | SwiftUI app turning text prompts and photos into AI-generated artwork | [App Store](https://apps.apple.com/sg/app/ai-image-generator-snap-ai/id6752130657) |
-| **RelaxPal – Mood & Anxiety Tracker** | Wellness companion featuring mood journaling, guided breathing, and sleep tracking (MVVM + Clean Architecture) | [App Store](https://apps.apple.com/sg/app/mood-tracker-relaxpal/id6749490652) |
+<table>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/metrogo-kl-mrt-lrt-ktm-train/id6806532521">
+        <img src="assets/apps/metrogo.png" width="52" height="52" alt="MetroGO" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/metrogo-kl-mrt-lrt-ktm-train/id6806532521">MetroGO: KL MRT LRT KTM Train</a></strong> · <code>Travel</code><br/>
+      Every LRT, MRT, Monorail &amp; KTM Komuter line in the Klang Valley — one app, no ads, no account, no tracking.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/metrogo-kl-mrt-lrt-ktm-train/id6806532521">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download MetroGO" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/ember-fox-focus-app-blocker/id6757117435">
+        <img src="assets/apps/emberfox.png" width="52" height="52" alt="Ember Fox" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/ember-fox-focus-app-blocker/id6757117435">Ember Fox: Focus &amp; App Blocker</a></strong> · <code>Productivity</code><br/>
+      Mascot-led SwiftUI focus companion with one-tap focus mode and scheduled app blocking to stop mindless scrolling.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/ember-fox-focus-app-blocker/id6757117435">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download Ember Fox" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/dropmate-file-manager/id6759007364">
+        <img src="assets/apps/dropmate.png" width="52" height="52" alt="DropMate" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/dropmate-file-manager/id6759007364">DropMate: File Manager</a></strong> · <code>Productivity</code><br/>
+      Smart iOS file organizer that catches AirDrop, shared files, and downloads automatically — no more messy folders.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/dropmate-file-manager/id6759007364">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download DropMate" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/lovepause-cozy-couples/id6761849315">
+        <img src="assets/apps/lovepause.png" width="52" height="52" alt="LovePause" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/lovepause-cozy-couples/id6761849315">LovePause: Cozy Couples</a></strong> · <code>Health &amp; Fitness</code><br/>
+      Stop the fight before it starts — a guided pause built for the exact moment before an argument spirals.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/lovepause-cozy-couples/id6761849315">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download LovePause" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/fasting-tracker-fasttrack/id6759006944">
+        <img src="assets/apps/fasttrack.png" width="52" height="52" alt="FastTrack" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/fasting-tracker-fasttrack/id6759006944">Fasting Tracker: FastTrack</a></strong> · <code>Health &amp; Fitness</code><br/>
+      Clean, intuitive intermittent fasting tracker supporting everything from 12:12 beginner plans to OMAD.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/fasting-tracker-fasttrack/id6759006944">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download FastTrack" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/ai-image-generator-snap-ai/id6752130657">
+        <img src="assets/apps/snapai.png" width="52" height="52" alt="Snap.AI" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/ai-image-generator-snap-ai/id6752130657">AI Image Generator: SNAP.AI</a></strong> · <code>Photo &amp; Video</code><br/>
+      SwiftUI AI photo &amp; hairstyle generator turning text prompts and photos into studio-quality artwork.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/ai-image-generator-snap-ai/id6752130657">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download Snap.AI" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="72">
+      <a href="https://apps.apple.com/my/app/mood-tracker-relaxpal/id6749490652">
+        <img src="assets/apps/relaxpal.png" width="52" height="52" alt="RelaxPal" />
+      </a>
+    </td>
+    <td>
+      <strong><a href="https://apps.apple.com/my/app/mood-tracker-relaxpal/id6749490652">Mood Tracker: RelaxPal</a></strong> · <code>Health &amp; Fitness</code><br/>
+      Wellness companion featuring mood journaling, guided breathing, and sleep tracking built with MVVM + Clean Architecture.
+    </td>
+    <td align="center" width="110">
+      <a href="https://apps.apple.com/my/app/mood-tracker-relaxpal/id6749490652">
+        <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="Download RelaxPal" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="right">
+  <a href="https://apps.apple.com/developer/lahiru-chathuranga/id1830723819">Browse all apps on the App Store →</a>
+</p>
 
 ---
 
