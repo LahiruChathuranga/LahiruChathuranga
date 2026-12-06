@@ -1,49 +1,78 @@
-<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lahiru Chathuranga — Senior iOS Engineer">
+<svg width="900" height="224" viewBox="0 0 900 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lahiru Chathuranga — Senior iOS Engineer">
   <defs>
-    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="60%" stop-color="#F8FAFC"/>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EEF2FF"/>
       <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
-    <radialGradient id="glow-orange-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(260 180)">
-      <stop offset="0%" stop-color="#F05138" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#F05138" stop-opacity="0"/>
+    <radialGradient id="orb1-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(770 42) rotate(130) scale(260 190)">
+      <stop offset="0%" stop-color="#FF5E3A" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FF5E3A" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-blue-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 190) rotate(-25) scale(280 160)">
-      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.10"/>
+    <radialGradient id="orb2-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(130 200) rotate(-20) scale(300 180)">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accent-line-l" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#F05138"/>
+    <radialGradient id="orb3-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 195) rotate(10) scale(240 130)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass-light" x1="0" y1="0" x2="0" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.72)"/>
+      <stop offset="45%" stop-color="rgba(255,255,255,0.42)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.72)"/>
+    </linearGradient>
+    <linearGradient id="sheen-light" x1="0" y1="0" x2="520" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="rim-light" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.95)"/>
+      <stop offset="48%" stop-color="rgba(15,23,42,0.12)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.80)"/>
+    </linearGradient>
+    <linearGradient id="accent-light" x1="0" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5E3A"/>
+      <stop offset="50%" stop-color="#A855F7"/>
       <stop offset="100%" stop-color="#0A84FF"/>
     </linearGradient>
+    <clipPath id="clip-light">
+      <rect x="0" y="0" width="900" height="224" rx="24"/>
+    </clipPath>
   </defs>
 
-  <rect width="900" height="210" rx="16" fill="url(#bg-light)"/>
-  <rect width="900" height="210" rx="16" fill="url(#glow-orange-l)"/>
-  <rect width="900" height="210" rx="16" fill="url(#glow-blue-l)"/>
-  <rect x="0.75" y="0.75" width="898.5" height="208.5" rx="15.25" stroke="#0F172A" stroke-opacity="0.10" stroke-width="1.5"/>
+  <g clip-path="url(#clip-light)">
+    <rect width="900" height="224" fill="url(#bg-light)"/>
+    <rect width="900" height="224" fill="url(#orb1-light)"/>
+    <rect width="900" height="224" fill="url(#orb2-light)"/>
+    <rect width="900" height="224" fill="url(#orb3-light)"/>
 
-  <!-- Subtle architectural grid dots on right -->
-  <g fill="#0F172A" fill-opacity="0.09">
-    <circle cx="760" cy="54" r="2"/><circle cx="784" cy="54" r="2"/><circle cx="808" cy="54" r="2"/><circle cx="832" cy="54" r="2"/>
-    <circle cx="760" cy="78" r="2"/><circle cx="784" cy="78" r="2"/><circle cx="808" cy="78" r="2"/><circle cx="832" cy="78" r="2"/>
-    <circle cx="760" cy="102" r="2"/><circle cx="784" cy="102" r="2"/><circle cx="808" cy="102" r="2"/><circle cx="832" cy="102" r="2"/>
-    <circle cx="760" cy="126" r="2"/><circle cx="784" cy="126" r="2"/><circle cx="808" cy="126" r="2"/><circle cx="832" cy="126" r="2"/>
+    <!-- Inner Liquid Glass Panel -->
+    <rect x="14" y="14" width="872" height="196" rx="18" fill="url(#glass-light)"/>
+    <path d="M14 32 C14 22 22 14 32 14 L520 14 L320 210 L32 210 C22 210 14 202 14 192 Z" fill="url(#sheen-light)"/>
+    <rect x="14.75" y="14.75" width="870.5" height="194.5" rx="17.25" stroke="url(#rim-light)" stroke-width="1.2"/>
+    <!-- Specular top liquid highlight -->
+    <line x1="48" y1="15.2" x2="420" y2="15.2" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Glass status pill -->
+    <rect x="44" y="38" width="166" height="26" rx="13" fill="rgba(255,255,255,0.75)" stroke="rgba(15,23,42,0.10)" stroke-width="1"/>
+    <circle cx="59" cy="51" r="4" fill="#34D399"/>
+    <text x="71" y="55" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">KUALA LUMPUR, MY</text>
+
+    <!-- Right glass stat pill -->
+    <rect x="692" y="38" width="164" height="26" rx="13" fill="rgba(255,255,255,0.75)" stroke="rgba(15,23,42,0.10)" stroke-width="1"/>
+    <text x="774" y="55" text-anchor="middle" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.2">7 Apps on App Store</text>
+
+    <!-- Name -->
+    <text x="44" y="116" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1">Lahiru Chathuranga</text>
+
+    <!-- Prismatic accent line -->
+    <rect x="44" y="130" width="176" height="3.5" rx="1.75" fill="url(#accent-light)"/>
+
+    <!-- Subtitle -->
+    <text x="44" y="160" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Senior iOS Engineer  ·  Digital Banking &amp; Security  ·  macOS/iOS &amp; AI Builder</text>
+    <text x="44" y="185" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">8+ years shipping mission-critical fintech apps, modular Swift SDKs, and native Apple tools</text>
   </g>
-
-  <!-- Accent pill -->
-  <rect x="48" y="42" width="142" height="24" rx="12" fill="#0F172A" fill-opacity="0.04" stroke="#0F172A" stroke-opacity="0.10"/>
-  <circle cx="62" cy="54" r="4" fill="#10B981"/>
-  <text x="74" y="58" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">KUALA LUMPUR, MY</text>
-
-  <!-- Main Name -->
-  <text x="48" y="114" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Lahiru Chathuranga</text>
-
-  <!-- Accent bar -->
-  <rect x="48" y="128" width="160" height="3" rx="1.5" fill="url(#accent-line-l)"/>
-
-  <!-- Subtitle -->
-  <text x="48" y="158" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Senior iOS Engineer  ·  Digital Banking &amp; Security  ·  macOS/iOS &amp; AI Builder</text>
-  <text x="48" y="182" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">8+ years shipping mission-critical fintech apps, modular Swift SDKs, and native developer tools</text>
+  <rect x="0.75" y="0.75" width="898.5" height="222.5" rx="23.25" stroke="url(#rim-light)" stroke-width="1.2"/>
 </svg>
