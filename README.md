@@ -114,6 +114,27 @@ Senior iOS Engineer with **8+ years** of experience (including **3+ years of tec
 
 ---
 
+### Web Apps
+
+<p align="center">
+  <a href="https://shortspool.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/tiles/shortspool-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/tiles/shortspool-light.svg" />
+      <img src="assets/tiles/shortspool-dark.svg" alt="ShortSpool: Bulk Scheduler" width="49%" />
+    </picture>
+  </a>
+  <a href="https://cardpup.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/tiles/cardpup-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/tiles/cardpup-light.svg" />
+      <img src="assets/tiles/cardpup-dark.svg" alt="Cardpup: Social Card Studio" width="49%" />
+    </picture>
+  </a>
+</p>
+
+---
+
 ### Core Expertise
 
 | Domain | Technologies & Practices |
