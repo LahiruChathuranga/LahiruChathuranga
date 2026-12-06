@@ -1,0 +1,49 @@
+<svg width="900" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lahiru Chathuranga — Senior iOS Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <radialGradient id="glow-orange-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(260 180)">
+      <stop offset="0%" stop-color="#F05138" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F05138" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-blue-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 190) rotate(-25) scale(280 160)">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F05138"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="210" rx="16" fill="url(#bg-light)"/>
+  <rect width="900" height="210" rx="16" fill="url(#glow-orange-l)"/>
+  <rect width="900" height="210" rx="16" fill="url(#glow-blue-l)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="208.5" rx="15.25" stroke="#0F172A" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Subtle architectural grid dots on right -->
+  <g fill="#0F172A" fill-opacity="0.09">
+    <circle cx="760" cy="54" r="2"/><circle cx="784" cy="54" r="2"/><circle cx="808" cy="54" r="2"/><circle cx="832" cy="54" r="2"/>
+    <circle cx="760" cy="78" r="2"/><circle cx="784" cy="78" r="2"/><circle cx="808" cy="78" r="2"/><circle cx="832" cy="78" r="2"/>
+    <circle cx="760" cy="102" r="2"/><circle cx="784" cy="102" r="2"/><circle cx="808" cy="102" r="2"/><circle cx="832" cy="102" r="2"/>
+    <circle cx="760" cy="126" r="2"/><circle cx="784" cy="126" r="2"/><circle cx="808" cy="126" r="2"/><circle cx="832" cy="126" r="2"/>
+  </g>
+
+  <!-- Accent pill -->
+  <rect x="48" y="42" width="142" height="24" rx="12" fill="#0F172A" fill-opacity="0.04" stroke="#0F172A" stroke-opacity="0.10"/>
+  <circle cx="62" cy="54" r="4" fill="#10B981"/>
+  <text x="74" y="58" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">KUALA LUMPUR, MY</text>
+
+  <!-- Main Name -->
+  <text x="48" y="114" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Lahiru Chathuranga</text>
+
+  <!-- Accent bar -->
+  <rect x="48" y="128" width="160" height="3" rx="1.5" fill="url(#accent-line-l)"/>
+
+  <!-- Subtitle -->
+  <text x="48" y="158" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Senior iOS Engineer  ·  Digital Banking &amp; Security  ·  macOS/iOS &amp; AI Builder</text>
+  <text x="48" y="182" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">8+ years shipping mission-critical fintech apps, modular Swift SDKs, and native developer tools</text>
+</svg>

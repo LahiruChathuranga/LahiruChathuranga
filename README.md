@@ -1,54 +1,69 @@
-# 👋 Hi, I'm Lahiru Chathuranga
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img src="assets/banner-dark.svg" alt="Lahiru Chathuranga — Senior iOS Engineer" width="100%" />
+  </picture>
+</p>
 
-<div align="center">
-  
-[![Years Badge](https://img.shields.io/badge/Experience-6%20Years-success)](/)
-[![iOS Badge](https://img.shields.io/badge/iOS-Developer-black?logo=apple)](/)
-[![Swift Badge](https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white)](/)
-[![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=blueviolet)](/)
-
-</div>
-
-## 🚀 About Me
-iOS Developer with 7 years of experience crafting elegant and efficient mobile solutions. Passionate about creating intuitive user experiences and writing clean, maintainable code.
-
-## 💻 Tech Stack
-- **Languages & Frameworks**
-  - ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white) Swift 5
-  - ![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white) SwiftUI
-  - ![UIKit](https://img.shields.io/badge/UIKit-2396F3?style=flat&logo=ios&logoColor=white) UIKit
-
-- **Development Tools & SDKs**
-  - ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white) Xcode
-  - ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black) Firebase
-  - ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) Git
-
-- **iOS Development**
-  - 📱 APNS & Push Notifications
-  - 🔐 Authentication & KeyChain
-  - 💾 CoreData & Realm
-  - 🌐 Alamofire & Networking
-  - 🎥 AVKit & Media
-  - 🔒 Data Encryption
-  - 📦 CocoaPods & SPM
-
-## 📊 GitHub Stats
-
-<div align="center">
-  
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LahiruChathuranga&show_icons=true&theme=tokyonight)](https://github.com/LahiruChathuranga)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LahiruChathuranga&layout=compact&theme=tokyonight)](https://github.com/LahiruChathuranga)
-
-</div>
-
-## 🤝 Let's Connect!
-- 💼 [LinkedIn](www.linkedin.com/in/hiru93)
-- 📫 Email: hiru.wlc@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/hiru93">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:hiru.wlc@gmail.com">
+    <img src="https://img.shields.io/badge/Email-hiru.wlc%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://img.shields.io/badge/Experience-8%2B%20Years-10B981?style=flat-square" alt="8+ Years Experience" />
+  <img src="https://img.shields.io/badge/MSc%20in%20AI-University%20of%20Moratuwa-6366F1?style=flat-square" alt="MSc in Artificial Intelligence" />
+</p>
 
 ---
-<div align="center">
-  
-📱 Open to collaboration on iOS projects!
 
-</div>
+### About Me
+
+Senior iOS Engineer with **8+ years** of experience (including **3+ years of technical leadership**) building mission-critical digital banking, fintech, and enterprise mobile applications across Malaysia, Singapore, and Sri Lanka.
+
+- **Currently:** Senior iOS Developer at **Helius Technologies** working on the **UOB TMRW** digital banking app in Malaysia
+- **Previously:** Led the **Singtel Employee** iOS app (~5,000 users) in Singapore, built fraud & card/payment flows for **UOB TMRW MY & SG**, and architected the white-label **Authnex Identity SDK** powering banking & stock exchange apps
+- **Academics & Research:** Pursuing an **MSc in Artificial Intelligence** at the University of Moratuwa, researching explainable ML for localized cybersecurity threat detection
+- **After Hours:** Building native macOS developer tools, indie iOS apps, and AI-assisted developer workflows
+
+---
+
+### Featured Open Source
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [**SwiftPane**](https://github.com/LahiruChathuranga/SwiftPane) | Native macOS Swift & SwiftUI Playground IDE in Liquid Glass — live Memory/ARC/Leak Inspector, Thread Swimlanes, `sourcekit-lsp`, and 1-line SPM imports | `Swift` `SwiftUI` `macOS` |
+| [**Cybersecurity-Threat-Detection**](https://github.com/LahiruChathuranga/Cybersecurity-Threat-Detection) | Real-time detection & explainability (SHAP & LIME) for localized phishing & SMS smishing targeting Sri Lankan banks | `Python` `ML` `SHAP` `LIME` |
+| [**claude-skill-app-icon-generator**](https://github.com/LahiruChathuranga/claude-skill-app-icon-generator) | Claude Code skill that extracts real brand tokens, generates AI app icon candidates, validates App Store/Play Store rules, and installs directly into asset catalogs | `Python` `AI` `iOS` `Android` |
+| [**SwiftyCalendarView**](https://github.com/LahiruChathuranga/SwiftyCalendarView) | Lightweight, customizable SwiftUI calendar and date picker library for iOS with SPM & CocoaPods support | `Swift` `SwiftUI` `SPM` |
+| [**SwiftyKeychain**](https://github.com/LahiruChathuranga/SwiftyKeychain) | Lightweight Swift wrapper for secure iOS Keychain storage and retrieval | `Swift` `Security` `iOS` |
+
+---
+
+### Shipped on the App Store
+
+| App | Description | Link |
+| :--- | :--- | :--- |
+| **Ember Fox: Focus & App Blocker** | Mascot-led SwiftUI productivity app with one-tap focus mode and scheduled app blocking to cut screen time | [App Store](https://apps.apple.com/sg/app/ember-fox-focus-app-blocker/id6757117435) |
+| **Snap.AI – AI Image Generator** | SwiftUI app turning text prompts and photos into AI-generated artwork | [App Store](https://apps.apple.com/sg/app/ai-image-generator-snap-ai/id6752130657) |
+| **RelaxPal – Mood & Anxiety Tracker** | Wellness companion featuring mood journaling, guided breathing, and sleep tracking (MVVM + Clean Architecture) | [App Store](https://apps.apple.com/sg/app/mood-tracker-relaxpal/id6749490652) |
+
+---
+
+### Core Expertise
+
+| Domain | Technologies & Practices |
+| :--- | :--- |
+| **Apple Platforms** | Swift · SwiftUI · UIKit · Combine · Swift Concurrency (`async/await`) · Objective-C · macOS |
+| **Architecture & Quality** | MVVM · Clean Architecture (VIP / VIPER) · Modular SDKs · XCTest & Swift Testing · SPM · CocoaPods |
+| **Banking-Grade Security** | OAuth 2.0 · JWT · SSL / Certificate Pinning · Device Binding · Biometric Auth · Keychain · OWASP Mobile |
+| **CI/CD, Cloud & AI** | Jenkins · Bamboo · SonarQube · NexusIQ · Firebase · Python · Explainable AI (SHAP / LIME) · Claude Code |
+
+---
+
+<p align="center">
+  Open to collaborating on interesting <strong>Swift / macOS / iOS</strong> tools and <strong>applied AI</strong> projects.<br/>
+  <a href="https://www.linkedin.com/in/hiru93">LinkedIn</a> · <a href="mailto:hiru.wlc@gmail.com">hiru.wlc@gmail.com</a>
+</p>
