@@ -37,7 +37,7 @@ Senior iOS Engineer with **8+ years** of experience (including **3+ years of tec
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**SwiftPane**](https://github.com/LahiruChathuranga/SwiftPane) | Native macOS Swift & SwiftUI Playground IDE in Liquid Glass — live Memory/ARC/Leak Inspector, Thread Swimlanes, `sourcekit-lsp`, and 1-line SPM imports | `Swift` `SwiftUI` `macOS` |
+| [**SwiftDen**](https://github.com/LahiruChathuranga/SwiftPane) | Native macOS Swift & SwiftUI Playground IDE in Liquid Glass — live Memory/ARC/Leak Inspector, Thread Swimlanes, `sourcekit-lsp`, and 1-line SPM imports | `Swift` `SwiftUI` `macOS` |
 | [**Cybersecurity-Threat-Detection**](https://github.com/LahiruChathuranga/Cybersecurity-Threat-Detection) | Real-time detection & explainability (SHAP & LIME) for localized phishing & SMS smishing targeting Sri Lankan banks | `Python` `ML` `SHAP` `LIME` |
 | [**claude-skill-app-icon-generator**](https://github.com/LahiruChathuranga/claude-skill-app-icon-generator) | Claude Code skill that extracts real brand tokens, generates AI app icon candidates, validates App Store/Play Store rules, and installs directly into asset catalogs | `Python` `AI` `iOS` `Android` |
 | [**SwiftyCalendarView**](https://github.com/LahiruChathuranga/SwiftyCalendarView) | Lightweight, customizable SwiftUI calendar and date picker library for iOS with SPM & CocoaPods support | `Swift` `SwiftUI` `SPM` |
